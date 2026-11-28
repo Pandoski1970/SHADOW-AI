@@ -9,6 +9,7 @@ An independent, source-first investigation workspace for true-crime research. It
 - Premium responsive Next.js Command Center.
 - Human-approval gate for external collection; no external search runs by default.
 - Docker Compose, local SQLite development, tests and Dossier integration analysis.
+- LangGraph orchestration, Trafilatura extraction, pgvector memory, Haystack retrieval, Presidio PII redaction, Langfuse tracing and optional SearXNG discovery.
 
 ## Run locally
 
@@ -34,6 +35,10 @@ Claims use exactly `CONFIRMED`, `DOCUMENTED`, `TESTIMONY`, `HYPOTHESIS`, `DISPUT
 ## Dossier status
 
 See [the evidence-based integration analysis](docs/DOSSIER_ANALYSIS.md). DOSSIER’s public repository currently has no observable technical contract, so the adapter is deliberately blocked from declaring compatibility.
+
+## Open-source integrations
+
+The integration boundaries, activation model and licence-sensitive SearXNG deployment are documented in [INTEGRATIONS.md](docs/INTEGRATIONS.md). To enable self-hosted discovery, use `docker compose --profile research up`; it is never started by default.
 
 ## Roadmap
 

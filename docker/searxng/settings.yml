@@ -1,0 +1,13 @@
+use_default_settings: true
+general:
+  instance_name: "SHADOW AI Research"
+search:
+  safe_search: 1
+server:
+  bind_address: "0.0.0.0"
+  port: 8080
+  secret_key: "replace-this-on-deployment"
+  limiter: true
+outgoing:
+  request_timeout: 5.0
+  max_request_timeout: 10.0
